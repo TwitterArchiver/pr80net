@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-10-12T09:12:12",
+  "last_updated": "2026-12-11T18:16:12",
   "html": {
     "https://web.archive.org/web/20260726093127if_/https://twitter.com/pr80net/status/2081311427676262703": {
       "status": "done",
@@ -1591,20 +1591,20 @@
       "miss_count": 1
     },
     "https://web.archive.org/web/20260827161103if_/https://twitter.com/pr80net/status/2093008402163323001": {
-      "status": "failed",
-      "last_updated": "2026-10-12T09:04:43",
+      "status": "done",
+      "last_updated": "2026-12-11T18:09:44",
       "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260827161103if_/https://twitter.com/pr80net/status/2093008402163323001",
       "miss_count": 2
     },
     "https://web.archive.org/web/20260827162654if_/https://twitter.com/pr80net/status/2093012388492796226": {
-      "status": "failed",
-      "last_updated": "2026-10-12T09:04:43",
+      "status": "done",
+      "last_updated": "2026-12-11T18:09:43",
       "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260827162654if_/https://twitter.com/pr80net/status/2093012388492796226",
       "miss_count": 2
     },
     "https://web.archive.org/web/20260827165234if_/https://twitter.com/pr80net/status/2093018847104373234": {
-      "status": "failed",
-      "last_updated": "2026-10-12T09:04:43",
+      "status": "done",
+      "last_updated": "2026-12-11T18:09:43",
       "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260827165234if_/https://twitter.com/pr80net/status/2093018847104373234",
       "miss_count": 2
     },
@@ -1619,38 +1619,38 @@
       "last_updated": "2026-09-20T17:30:06"
     },
     "https://web.archive.org/web/20260828004746if_/https://twitter.com/pr80net/status/2093138436228280497": {
-      "status": "failed",
-      "last_updated": "2026-10-12T09:04:45",
+      "status": "done",
+      "last_updated": "2026-12-11T18:09:43",
       "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260828004746if_/https://twitter.com/pr80net/status/2093138436228280497",
       "miss_count": 2
     },
     "https://web.archive.org/web/20260828153337if_/https://twitter.com/pr80net/status/2093361368317771783": {
-      "status": "failed",
-      "last_updated": "2026-10-12T09:04:46",
+      "status": "done",
+      "last_updated": "2026-12-11T18:09:43",
       "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260828153337if_/https://twitter.com/pr80net/status/2093361368317771783",
       "miss_count": 2
     },
     "https://web.archive.org/web/20260903174602if_/https://twitter.com/pr80net/status/2095569019478921250": {
-      "status": "failed",
-      "last_updated": "2026-10-12T09:04:48",
+      "status": "done",
+      "last_updated": "2026-12-11T18:09:43",
       "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260903174602if_/https://twitter.com/pr80net/status/2095569019478921250",
       "miss_count": 2
     },
     "https://web.archive.org/web/20260903180126if_/https://twitter.com/pr80net/status/2095572893103174018": {
-      "status": "failed",
-      "last_updated": "2026-10-12T09:04:49",
+      "status": "done",
+      "last_updated": "2026-12-11T18:09:44",
       "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260903180126if_/https://twitter.com/pr80net/status/2095572893103174018",
       "miss_count": 2
     },
     "https://web.archive.org/web/20260903191141if_/https://twitter.com/pr80net/status/2095590572866322511": {
-      "status": "failed",
-      "last_updated": "2026-10-12T09:04:51",
+      "status": "done",
+      "last_updated": "2026-12-11T18:09:43",
       "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260903191141if_/https://twitter.com/pr80net/status/2095590572866322511",
       "miss_count": 2
     },
     "https://web.archive.org/web/20260903191229if_/https://twitter.com/pr80net/status/2095590776248176681": {
-      "status": "failed",
-      "last_updated": "2026-10-12T09:04:54",
+      "status": "done",
+      "last_updated": "2026-12-11T18:09:44",
       "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260903191229if_/https://twitter.com/pr80net/status/2095590776248176681",
       "miss_count": 2
     },
@@ -1675,8 +1675,8 @@
       "last_updated": "2026-10-12T09:04:55"
     },
     "https://web.archive.org/web/20260923153535if_/https://twitter.com/pr80net/status/2102783947767968252": {
-      "status": "failed",
-      "last_updated": "2026-10-12T09:04:56",
+      "status": "done",
+      "last_updated": "2026-12-11T18:09:44",
       "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260923153535if_/https://twitter.com/pr80net/status/2102783947767968252",
       "miss_count": 1
     },
@@ -1685,8 +1685,8 @@
       "last_updated": "2026-10-12T09:04:57"
     },
     "https://web.archive.org/web/20261008130452if_/https://twitter.com/pr80net/status/2108181836233154838": {
-      "status": "failed",
-      "last_updated": "2026-10-12T09:05:00",
+      "status": "done",
+      "last_updated": "2026-12-11T18:09:50",
       "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261008130452if_/https://twitter.com/pr80net/status/2108181836233154838",
       "miss_count": 1
     },
@@ -1699,8 +1699,8 @@
       "last_updated": "2026-10-12T09:05:01"
     },
     "https://web.archive.org/web/20261010012212if_/https://twitter.com/pr80net/status/2108729779273023846": {
-      "status": "failed",
-      "last_updated": "2026-10-12T09:05:01",
+      "status": "done",
+      "last_updated": "2026-12-11T18:09:50",
       "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261010012212if_/https://twitter.com/pr80net/status/2108729779273023846",
       "miss_count": 1
     },
@@ -1709,8 +1709,8 @@
       "last_updated": "2026-10-12T09:05:05"
     },
     "https://web.archive.org/web/20261010051129if_/https://twitter.com/pr80net/status/2108787480925540848": {
-      "status": "failed",
-      "last_updated": "2026-10-12T09:05:06",
+      "status": "done",
+      "last_updated": "2026-12-11T18:09:49",
       "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261010051129if_/https://twitter.com/pr80net/status/2108787480925540848",
       "miss_count": 1
     }
@@ -2490,7 +2490,7 @@
       "referenced_by": [
         "20260729083243_twitter_com_pr80net_status_2082383809367212279.json"
       ],
-      "last_updated": "2026-10-12T09:05:06"
+      "last_updated": "2026-12-11T18:09:51"
     },
     "https://pbs.twimg.com/media/HOYcU2cbMAA1zkt.png": {
       "status": "failed",
@@ -2498,9 +2498,9 @@
         "20260729083243_twitter_com_pr80net_status_2082383809367212279.json",
         "20260729083804_twitter_com_pr80net_status_2082385153612263586.json"
       ],
-      "last_updated": "2026-10-12T09:05:29",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260729083243/https://pbs.twimg.com/media/HOYcU2cbMAA1zkt.png (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f222d0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 15
+      "last_updated": "2026-12-11T18:10:13",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260729083243/https://pbs.twimg.com/media/HOYcU2cbMAA1zkt.png (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 18
     },
     "https://pbs.twimg.com/media/HOYcV8xagAARQLO.jpg": {
       "status": "failed",
@@ -2508,9 +2508,9 @@
         "20260729083243_twitter_com_pr80net_status_2082383809367212279.json",
         "20260729083804_twitter_com_pr80net_status_2082385153612263586.json"
       ],
-      "last_updated": "2026-10-12T09:05:32",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260729083243/https://pbs.twimg.com/media/HOYcV8xagAARQLO.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f4ca10>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 15
+      "last_updated": "2026-12-11T18:10:17",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260729083243/https://pbs.twimg.com/media/HOYcV8xagAARQLO.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 18
     },
     "https://pbs.twimg.com/media/HOYcX6Ga4AAn0PC.jpg": {
       "status": "failed",
@@ -2518,9 +2518,9 @@
         "20260729083243_twitter_com_pr80net_status_2082383809367212279.json",
         "20260729083804_twitter_com_pr80net_status_2082385153612263586.json"
       ],
-      "last_updated": "2026-10-12T09:05:35",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260729083243/https://pbs.twimg.com/media/HOYcX6Ga4AAn0PC.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f4f260>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 15
+      "last_updated": "2026-12-11T18:10:20",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260729083243/https://pbs.twimg.com/media/HOYcX6Ga4AAn0PC.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 18
     },
     "https://pbs.twimg.com/media/HOYcZzEagAA_0P2.jpg": {
       "status": "failed",
@@ -2528,9 +2528,9 @@
         "20260729083243_twitter_com_pr80net_status_2082383809367212279.json",
         "20260729083804_twitter_com_pr80net_status_2082385153612263586.json"
       ],
-      "last_updated": "2026-10-12T09:05:39",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260729083243/https://pbs.twimg.com/media/HOYcZzEagAA_0P2.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f4f560>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 15
+      "last_updated": "2026-12-11T18:10:24",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260729083243/https://pbs.twimg.com/media/HOYcZzEagAA_0P2.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 18
     },
     "https://pbs.twimg.com/media/HOYOQWjbwAAeQZN.jpg": {
       "status": "done",
@@ -2558,27 +2558,27 @@
       "referenced_by": [
         "20260730055557_twitter_com_pr80net_status_2082706743453442455.json"
       ],
-      "last_updated": "2026-10-12T09:05:41",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260730055557/https://pbs.twimg.com/media/HOc__xja8AE_8Gc.png (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f228a0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 10
+      "last_updated": "2026-12-11T18:10:27",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260730055557/https://pbs.twimg.com/media/HOc__xja8AE_8Gc.png (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 12
     },
     "https://pbs.twimg.com/media/HOdAAqKaEAA9Gci.png": {
       "status": "failed",
       "referenced_by": [
         "20260730055557_twitter_com_pr80net_status_2082706743453442455.json"
       ],
-      "last_updated": "2026-10-12T09:05:44",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260730055557/https://pbs.twimg.com/media/HOdAAqKaEAA9Gci.png (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f20dd0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 10
+      "last_updated": "2026-12-11T18:10:30",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260730055557/https://pbs.twimg.com/media/HOdAAqKaEAA9Gci.png (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 12
     },
     "https://pbs.twimg.com/media/HOdABjfbwAEo1IR.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260730055557_twitter_com_pr80net_status_2082706743453442455.json"
       ],
-      "last_updated": "2026-10-12T09:05:47",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260730055557/https://pbs.twimg.com/media/HOdABjfbwAEo1IR.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f4d8b0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 10
+      "last_updated": "2026-12-11T18:10:33",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260730055557/https://pbs.twimg.com/media/HOdABjfbwAEo1IR.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 12
     },
     "https://pbs.twimg.com/media/HOdZhO2aYAA0mIH.jpg": {
       "status": "done",
@@ -2677,9 +2677,9 @@
       "referenced_by": [
         "20260803081943_twitter_com_pr80net_status_2084192478283071695.json"
       ],
-      "last_updated": "2026-10-12T09:05:49",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260803081943/https://pbs.twimg.com/media/HOtus_DXcAAEPfG.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f99d30>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 10
+      "last_updated": "2026-12-11T18:10:36",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260803081943/https://pbs.twimg.com/media/HOtus_DXcAAEPfG.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 12
     },
     "https://pbs.twimg.com/media/HOyVFFqbMAA3ntB.jpg": {
       "status": "done",
@@ -2807,18 +2807,18 @@
       "referenced_by": [
         "20260805060123_twitter_com_pr80net_status_2084882438069915990.json"
       ],
-      "last_updated": "2026-10-12T09:05:52",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260805060123/https://pbs.twimg.com/media/HO78JP1X0AE1F01.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f4d7c0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 10
+      "last_updated": "2026-12-11T18:10:40",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260805060123/https://pbs.twimg.com/media/HO78JP1X0AE1F01.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 12
     },
     "https://pbs.twimg.com/media/HO9L0T0aIAAUxn0.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260805115341_twitter_com_pr80net_status_2084971098735829136.json"
       ],
-      "last_updated": "2026-10-12T09:05:54",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260805115341/https://pbs.twimg.com/media/HO9L0T0aIAAUxn0.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f6d280>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 10
+      "last_updated": "2026-12-11T18:10:43",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260805115341/https://pbs.twimg.com/media/HO9L0T0aIAAUxn0.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 12
     },
     "https://pbs.twimg.com/media/HO9O7eHaoAAKllP.jpg": {
       "status": "done",
@@ -3163,9 +3163,9 @@
       "referenced_by": [
         "20260810090007_twitter_com_pr80net_status_2086739358741344328.json"
       ],
-      "last_updated": "2026-10-12T09:05:57",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260810090007/https://pbs.twimg.com/media/HPWTw3zagAA27Qo.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f6dd60>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:10:46",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260810090007/https://pbs.twimg.com/media/HPWTw3zagAA27Qo.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HPWWuSRXQAAUgRZ.jpg": {
       "status": "done",
@@ -3279,27 +3279,27 @@
       "referenced_by": [
         "20260812143157_twitter_com_pr80net_status_2087547643648155959.json"
       ],
-      "last_updated": "2026-10-12T09:05:59",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260812143157/https://pbs.twimg.com/media/HO1mbGaaYAARLnW.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f6f230>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:10:49",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260812143157/https://pbs.twimg.com/media/HO1mbGaaYAARLnW.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HO1mblebEAAy2yI.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260812143157_twitter_com_pr80net_status_2087547643648155959.json"
       ],
-      "last_updated": "2026-10-12T09:06:02",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260812143157/https://pbs.twimg.com/media/HO1mblebEAAy2yI.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f4d760>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:10:52",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260812143157/https://pbs.twimg.com/media/HO1mblebEAAy2yI.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HO1mcHBaMAAE5IS.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260812143157_twitter_com_pr80net_status_2087547643648155959.json"
       ],
-      "last_updated": "2026-10-12T09:06:04",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260812143157/https://pbs.twimg.com/media/HO1mcHBaMAAE5IS.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f6d910>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:10:55",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260812143157/https://pbs.twimg.com/media/HO1mcHBaMAAE5IS.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HPiFhpKaEAA4KmJ.png": {
       "status": "done",
@@ -3355,36 +3355,36 @@
       "referenced_by": [
         "20260813064015_twitter_com_pr80net_status_2087791322115797057.json"
       ],
-      "last_updated": "2026-10-12T09:06:07",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260813064015/https://pbs.twimg.com/media/HPlSmNVbwAAO7Cv.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f4ee10>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:10:59",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260813064015/https://pbs.twimg.com/media/HPlSmNVbwAAO7Cv.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HPlSmNXagAAl4Cc.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260813064015_twitter_com_pr80net_status_2087791322115797057.json"
       ],
-      "last_updated": "2026-10-12T09:06:10",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260813064015/https://pbs.twimg.com/media/HPlSmNXagAAl4Cc.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f22f00>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:11:03",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260813064015/https://pbs.twimg.com/media/HPlSmNXagAAl4Cc.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HPlSmNVbMAAikZA.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260813064015_twitter_com_pr80net_status_2087791322115797057.json"
       ],
-      "last_updated": "2026-10-12T09:06:13",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260813064015/https://pbs.twimg.com/media/HPlSmNVbMAAikZA.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f4d4f0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:11:07",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260813064015/https://pbs.twimg.com/media/HPlSmNVbMAAikZA.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HPlSmNWaYAA8mEu.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260813064015_twitter_com_pr80net_status_2087791322115797057.json"
       ],
-      "last_updated": "2026-10-12T09:06:17",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260813064015/https://pbs.twimg.com/media/HPlSmNWaYAA8mEu.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f23e00>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:11:11",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260813064015/https://pbs.twimg.com/media/HPlSmNWaYAA8mEu.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HPmqMJzaAAAYEVh.jpg": {
       "status": "done",
@@ -3405,27 +3405,27 @@
       "referenced_by": [
         "20260813132156_twitter_com_pr80net_status_2087892409569181992.json"
       ],
-      "last_updated": "2026-10-12T09:06:19",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260813132156/https://pbs.twimg.com/media/HPmusRKaYAAfF5x.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f6dfa0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:11:15",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260813132156/https://pbs.twimg.com/media/HPmusRKaYAAfF5x.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HPmvB_Wa0AAlHsv.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260813132233_twitter_com_pr80net_status_2087892566872351132.json"
       ],
-      "last_updated": "2026-10-12T09:06:22",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260813132233/https://pbs.twimg.com/media/HPmvB_Wa0AAlHsv.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f6f200>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:11:18",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260813132233/https://pbs.twimg.com/media/HPmvB_Wa0AAlHsv.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HPm0KExbMAAGf8C.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260813135836_twitter_com_pr80net_status_2087901636849234195.json"
       ],
-      "last_updated": "2026-10-12T09:06:25",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260813135836/https://pbs.twimg.com/media/HPm0KExbMAAGf8C.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6fbb3e0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:11:21",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260813135836/https://pbs.twimg.com/media/HPm0KExbMAAGf8C.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HPm3W4haUAA6hXe.jpg": {
       "status": "done",
@@ -3439,9 +3439,9 @@
       "referenced_by": [
         "20260813135934_twitter_com_pr80net_status_2087901882878689683.json"
       ],
-      "last_updated": "2026-10-12T09:06:27",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260813135934/https://pbs.twimg.com/media/HPm1Yf2bwAAZarQ.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6fb9880>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:11:24",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260813135934/https://pbs.twimg.com/media/HPm1Yf2bwAAZarQ.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HPm2bTLbgAAMINf.jpg": {
       "status": "done",
@@ -3497,18 +3497,18 @@
       "referenced_by": [
         "20260814095605_twitter_com_pr80net_status_2088202995016323420.json"
       ],
-      "last_updated": "2026-10-12T09:06:30",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260814095605/https://pbs.twimg.com/media/HPrI7ZybsAAs4ah.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f98aa0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:11:27",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260814095605/https://pbs.twimg.com/media/HPrI7ZybsAAs4ah.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HPrI7_1aEAAC4nw.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260814095605_twitter_com_pr80net_status_2088202995016323420.json"
       ],
-      "last_updated": "2026-10-12T09:06:33",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260814095605/https://pbs.twimg.com/media/HPrI7_1aEAAC4nw.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f23ce0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:11:31",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260814095605/https://pbs.twimg.com/media/HPrI7_1aEAAC4nw.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HPr_9j-bEAA3pNU.jpg": {
       "status": "done",
@@ -3530,36 +3530,36 @@
       "referenced_by": [
         "20260815140349_twitter_com_pr80net_status_2088627727284998409.json"
       ],
-      "last_updated": "2026-10-12T09:06:36",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260815140349/https://pbs.twimg.com/media/HPxLn0Fb0AA6JdN.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f221e0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:11:35",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260815140349/https://pbs.twimg.com/media/HPxLn0Fb0AA6JdN.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HPxLoNjbcAAeLfx.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260815140349_twitter_com_pr80net_status_2088627727284998409.json"
       ],
-      "last_updated": "2026-10-12T09:06:39",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260815140349/https://pbs.twimg.com/media/HPxLoNjbcAAeLfx.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f209e0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:11:38",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260815140349/https://pbs.twimg.com/media/HPxLoNjbcAAeLfx.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HPxLpWyaUAEwjG5.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260815140349_twitter_com_pr80net_status_2088627727284998409.json"
       ],
-      "last_updated": "2026-10-12T09:06:42",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260815140349/https://pbs.twimg.com/media/HPxLpWyaUAEwjG5.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6f227b0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:11:42",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260815140349/https://pbs.twimg.com/media/HPxLpWyaUAEwjG5.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HPxLq51bsAASBTV.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260815140349_twitter_com_pr80net_status_2088627727284998409.json"
       ],
-      "last_updated": "2026-10-12T09:06:45",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260815140349/https://pbs.twimg.com/media/HPxLq51bsAASBTV.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6fb82c0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:11:46",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260815140349/https://pbs.twimg.com/media/HPxLq51bsAASBTV.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HPxTYO9WIAAY4i2.jpg": {
       "status": "done",
@@ -3603,54 +3603,54 @@
       "referenced_by": [
         "20260818105412_twitter_com_pr80net_status_2089667169802244257.json"
       ],
-      "last_updated": "2026-10-12T09:06:50",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260818105412im_/https://pbs.twimg.com/media/HP_7k5obYAA2uLS.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f6cef0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:11:49",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260818105412/https://pbs.twimg.com/media/HP_7k5obYAA2uLS.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HP_7luvbwAA_7Jp.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260818105412_twitter_com_pr80net_status_2089667169802244257.json"
       ],
-      "last_updated": "2026-10-12T09:06:53",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260818105412/https://pbs.twimg.com/media/HP_7luvbwAA_7Jp.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6fb9bb0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:11:53",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260818105412/https://pbs.twimg.com/media/HP_7luvbwAA_7Jp.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HP_7nlVbQAA4yq7.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260818105412_twitter_com_pr80net_status_2089667169802244257.json"
       ],
-      "last_updated": "2026-10-12T09:06:58",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260818105412if_/https://pbs.twimg.com/media/HP_7nlVbQAA4yq7.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f6dbe0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:11:59",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260818105412if_/https://pbs.twimg.com/media/HP_7nlVbQAA4yq7.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400f53890>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HP_77d0a0AAn9wO.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260818105412_twitter_com_pr80net_status_2089667169802244257.json"
       ],
-      "last_updated": "2026-10-12T09:07:02",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260818105412/https://pbs.twimg.com/media/HP_77d0a0AAn9wO.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fc0b6fbb440>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:12:03",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260818105412im_/https://pbs.twimg.com/media/HP_77d0a0AAn9wO.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400f53c50>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQAC_fea4AIbsGp.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260818122516_twitter_com_pr80net_status_2089690089869963578.json"
       ],
-      "last_updated": "2026-10-12T09:07:07",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260818122516/https://pbs.twimg.com/media/HQAC_fea4AIbsGp.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f4c800>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:12:08",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260818122516im_/https://pbs.twimg.com/media/HQAC_fea4AIbsGp.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729402169450>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQAC_fbbUAAx7fF.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260818122516_twitter_com_pr80net_status_2089690089869963578.json"
       ],
-      "last_updated": "2026-10-12T09:07:12",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260818122516if_/https://pbs.twimg.com/media/HQAC_fbbUAAx7fF.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6fb8290>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:12:13",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260818122516im_/https://pbs.twimg.com/media/HQAC_fbbUAAx7fF.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729402169e50>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQAWSI4aIAE6zj_.jpg": {
       "status": "done",
@@ -3706,16 +3706,16 @@
       "referenced_by": [
         "20260818200521_twitter_com_pr80net_status_2089805872805658662.json"
       ],
-      "last_updated": "2026-10-12T09:05:06"
+      "last_updated": "2026-12-11T18:09:51"
     },
     "https://pbs.twimg.com/media/HQB4tOKaMAAPNUx.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260818200521_twitter_com_pr80net_status_2089805872805658662.json"
       ],
-      "last_updated": "2026-10-12T09:07:16",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260818200521im_/https://pbs.twimg.com/media/HQB4tOKaMAAPNUx.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f6f560>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:12:18",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260818200521im_/https://pbs.twimg.com/media/HQB4tOKaMAAPNUx.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x72940216ac10>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQEq-YdaEAA0odV.jpg": {
       "status": "done",
@@ -3757,34 +3757,34 @@
       "referenced_by": [
         "20260819111006_twitter_com_pr80net_status_2090033562737340652.json"
       ],
-      "last_updated": "2026-10-12T09:07:20",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260819111006im_/https://pbs.twimg.com/media/HQFES6kaoAEWAXY.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f23350>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:12:23",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260819111006im_/https://pbs.twimg.com/media/HQFES6kaoAEWAXY.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x72940216b610>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQFmBL9a0AAYhS4.png": {
       "status": "done",
       "referenced_by": [
         "20260819131036_twitter_com_pr80net_status_2090063883864269029.json"
       ],
-      "last_updated": "2026-10-12T09:05:06"
+      "last_updated": "2026-12-11T18:09:51"
     },
     "https://pbs.twimg.com/media/HQFhJgba0AAfXIo.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260819131036_twitter_com_pr80net_status_2090063883864269029.json"
       ],
-      "last_updated": "2026-10-12T09:07:24",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260819131036im_/https://pbs.twimg.com/media/HQFhJgba0AAfXIo.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6fba1b0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:12:27",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260819131036im_/https://pbs.twimg.com/media/HQFhJgba0AAfXIo.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400d8c410>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQFhJgbawAA7qiH.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260819131036_twitter_com_pr80net_status_2090063883864269029.json"
       ],
-      "last_updated": "2026-10-12T09:07:27",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260819131036im_/https://pbs.twimg.com/media/HQFhJgbawAA7qiH.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6fb85c0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:12:32",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260819131036im_/https://pbs.twimg.com/media/HQFhJgbawAA7qiH.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400d8d1d0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQFul8paUAASrvA.png": {
       "status": "done",
@@ -3812,9 +3812,9 @@
       "referenced_by": [
         "20260819140516_twitter_com_pr80net_status_2090077641663721941.json"
       ],
-      "last_updated": "2026-10-12T09:07:31",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260819140516im_/https://pbs.twimg.com/media/HQFyMRFakAA_idj.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f6ea20>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:12:36",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260819140516im_/https://pbs.twimg.com/media/HQFyMRFakAA_idj.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400d8dbd0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQF70hUa4AA_m_S.jpg": {
       "status": "done",
@@ -3884,9 +3884,9 @@
       "referenced_by": [
         "20260819154949_twitter_com_pr80net_status_2090103951882686690.json"
       ],
-      "last_updated": "2026-10-12T09:07:34",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260819154949im_/https://pbs.twimg.com/media/HQGEsLRbYAAIR2X.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f200e0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:12:40",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260819154949im_/https://pbs.twimg.com/media/HQGEsLRbYAAIR2X.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400d8e5d0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQGEgG7b0AAl5Qt.jpg": {
       "status": "done",
@@ -3921,36 +3921,36 @@
       "referenced_by": [
         "20260820133638_twitter_com_pr80net_status_2090432826919547060.json"
       ],
-      "last_updated": "2026-10-12T09:07:38",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260820133638im_/https://pbs.twimg.com/media/HQK0y4lbMAAPtfJ.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6fb9cd0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:12:45",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260820133638im_/https://pbs.twimg.com/media/HQK0y4lbMAAPtfJ.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400d8f250>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQK0y4mbAAA8REP.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260820133638_twitter_com_pr80net_status_2090432826919547060.json"
       ],
-      "last_updated": "2026-10-12T09:07:41",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260820133638im_/https://pbs.twimg.com/media/HQK0y4mbAAA8REP.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f6ffe0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:12:49",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260820133638im_/https://pbs.twimg.com/media/HQK0y4mbAAA8REP.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400d8fb10>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQK0y4vbgAA2tqX.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260820133638_twitter_com_pr80net_status_2090432826919547060.json"
       ],
-      "last_updated": "2026-10-12T09:07:46",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260820133638im_/https://pbs.twimg.com/media/HQK0y4vbgAA2tqX.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6e03fb0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:12:54",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260820133638im_/https://pbs.twimg.com/media/HQK0y4vbgAA2tqX.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400c5d090>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQK0y4mbIAAowH6.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260820133638_twitter_com_pr80net_status_2090432826919547060.json"
       ],
-      "last_updated": "2026-10-12T09:07:49",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260820133638im_/https://pbs.twimg.com/media/HQK0y4mbIAAowH6.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f9a2d0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:12:58",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260820133638im_/https://pbs.twimg.com/media/HQK0y4mbIAAowH6.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400c5d950>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQQ1CUvakAECDeM.jpg": {
       "status": "done",
@@ -3964,36 +3964,36 @@
       "referenced_by": [
         "20260822065044_twitter_com_pr80net_status_2091055450871808289.json"
       ],
-      "last_updated": "2026-10-12T09:07:53",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260822065044im_/https://pbs.twimg.com/media/HQTl3Gma4AAHmby.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f9a2d0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:13:02",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260822065044im_/https://pbs.twimg.com/media/HQTl3Gma4AAHmby.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400c5e0d0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQTl3G-bcAE1CRA.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260822065044_twitter_com_pr80net_status_2091055450871808289.json"
       ],
-      "last_updated": "2026-10-12T09:07:56",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260822065044im_/https://pbs.twimg.com/media/HQTl3G-bcAE1CRA.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f6e720>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:13:06",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260822065044im_/https://pbs.twimg.com/media/HQTl3G-bcAE1CRA.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400c5f390>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQTl3HUbUAAgj8o.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260822065044_twitter_com_pr80net_status_2091055450871808289.json"
       ],
-      "last_updated": "2026-10-12T09:08:00",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260822065044im_/https://pbs.twimg.com/media/HQTl3HUbUAAgj8o.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6fbb050>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:13:10",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260822065044im_/https://pbs.twimg.com/media/HQTl3HUbUAAgj8o.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400c5fd90>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQTl3GrbAAA9o-z.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260822065044_twitter_com_pr80net_status_2091055450871808289.json"
       ],
-      "last_updated": "2026-10-12T09:08:03",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260822065044im_/https://pbs.twimg.com/media/HQTl3GrbAAA9o-z.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f20530>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:13:15",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260822065044im_/https://pbs.twimg.com/media/HQTl3GrbAAA9o-z.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400b24410>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQYAT7AaAAAXVej.jpg": {
       "status": "done",
@@ -4014,36 +4014,36 @@
       "referenced_by": [
         "20260823131840_twitter_com_pr80net_status_2091515465076216222.json"
       ],
-      "last_updated": "2026-10-12T09:08:07",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260823131840im_/https://pbs.twimg.com/media/HQaNk6Sa4AE1rN3.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f6f7d0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:13:19",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260823131840im_/https://pbs.twimg.com/media/HQaNk6Sa4AE1rN3.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400e9fed0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQaNl89aAAEyl67.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260823131840_twitter_com_pr80net_status_2091515465076216222.json"
       ],
-      "last_updated": "2026-10-12T09:08:11",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260823131840im_/https://pbs.twimg.com/media/HQaNl89aAAEyl67.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6fb8830>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:13:24",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260823131840im_/https://pbs.twimg.com/media/HQaNl89aAAEyl67.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400e9ead0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQaNnVjaQAAlzMD.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260823131840_twitter_com_pr80net_status_2091515465076216222.json"
       ],
-      "last_updated": "2026-10-12T09:08:14",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260823131840im_/https://pbs.twimg.com/media/HQaNnVjaQAAlzMD.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f23a10>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:13:28",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260823131840im_/https://pbs.twimg.com/media/HQaNnVjaQAAlzMD.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400e9e5d0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQaNqvuaUAA0vK7.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260823131840_twitter_com_pr80net_status_2091515465076216222.json"
       ],
-      "last_updated": "2026-10-12T09:08:18",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260823131840im_/https://pbs.twimg.com/media/HQaNqvuaUAA0vK7.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f4c3e0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:13:32",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260823131840im_/https://pbs.twimg.com/media/HQaNqvuaUAA0vK7.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400e9da90>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQeWkxWbAAEL8fZ.png": {
       "status": "done",
@@ -4134,27 +4134,27 @@
       "referenced_by": [
         "20260825113501_twitter_com_pr80net_status_2092214157546533035.json"
       ],
-      "last_updated": "2026-10-12T09:08:21",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260825113501im_/https://pbs.twimg.com/media/HQkFb22bYAAgXZZ.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f98f80>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:13:37",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260825113501im_/https://pbs.twimg.com/media/HQkFb22bYAAgXZZ.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400e9c050>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQkFdtUaMAAaU2K.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260825113501_twitter_com_pr80net_status_2092214157546533035.json"
       ],
-      "last_updated": "2026-10-12T09:08:25",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260825113501im_/https://pbs.twimg.com/media/HQkFdtUaMAAaU2K.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f98e00>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:13:41",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260825113501im_/https://pbs.twimg.com/media/HQkFdtUaMAAaU2K.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729400e9c190>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQkFe7qbQAA66a8.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260825113501_twitter_com_pr80net_status_2092214157546533035.json"
       ],
-      "last_updated": "2026-10-12T09:08:29",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260825113501im_/https://pbs.twimg.com/media/HQkFe7qbQAA66a8.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f6ec90>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:13:45",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260825113501im_/https://pbs.twimg.com/media/HQkFe7qbQAA66a8.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x729402819d10>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQkWbhIbYAAvzi0.jpg": {
       "status": "done",
@@ -4317,18 +4317,18 @@
       "referenced_by": [
         "20260827090216_twitter_com_pr80net_status_2092900492376752170.json"
       ],
-      "last_updated": "2026-10-12T09:08:40",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260827090216im_/https://pbs.twimg.com/media/HQtR0QHa0AAntHS.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f4caa0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 4
+      "last_updated": "2026-12-11T18:13:59",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260827090216im_/https://pbs.twimg.com/media/HQtR0QHa0AAntHS.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x72940207c2d0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 6
     },
     "https://pbs.twimg.com/media/HQtR0QJa4AAA8LY.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260827090216_twitter_com_pr80net_status_2092900492376752170.json"
       ],
-      "last_updated": "2026-10-12T09:08:44",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260827090216im_/https://pbs.twimg.com/media/HQtR0QJa4AAA8LY.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f99220>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 4
+      "last_updated": "2026-12-11T18:14:17",
+      "last_reason": "ReadTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Read timed out. (read timeout=3)",
+      "miss_count": 6
     },
     "https://pbs.twimg.com/media/HQsUQx1aIAEGiMr.jpg": {
       "status": "done",
@@ -4359,13 +4359,13 @@
       "last_updated": "2026-09-20T17:30:25"
     },
     "https://pbs.twimg.com/media/HQvM-1ha8AAWAaT.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20260827150601_twitter_com_pr80net_status_2092992035330658814.json"
       ],
-      "last_updated": "2026-10-12T09:09:01",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260827150601if_/https://pbs.twimg.com/media/HQvM-1ha8AAWAaT.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f4e9c0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 4
+      "last_updated": "2026-12-11T18:14:50",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260827150601/https://pbs.twimg.com/media/HQvM-1ha8AAWAaT.jpg",
+      "miss_count": 6
     },
     "https://pbs.twimg.com/media/HQvnjV0a8AAq-Wu.jpg": {
       "status": "done",
@@ -4400,18 +4400,18 @@
       "referenced_by": [
         "20260826113607_twitter_com_pr80net_status_2092576823070888005.json"
       ],
-      "last_updated": "2026-10-12T09:08:32",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260826113607im_/https://pbs.twimg.com/media/HQpOdvEasAA5Xde.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f6e2a0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 2
+      "last_updated": "2026-12-11T18:13:50",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260826113607im_/https://pbs.twimg.com/media/HQpOdvEasAA5Xde.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x72940281ac10>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 4
     },
     "https://pbs.twimg.com/media/HQpOeuta8AAkdXC.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260826113607_twitter_com_pr80net_status_2092576823070888005.json"
       ],
-      "last_updated": "2026-10-12T09:08:37",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260826113607im_/https://pbs.twimg.com/media/HQpOeuta8AAkdXC.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f6f650>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 2
+      "last_updated": "2026-12-11T18:13:55",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260826113607im_/https://pbs.twimg.com/media/HQpOeuta8AAkdXC.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x72940281b390>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 4
     },
     "https://pbs.twimg.com/media/HQpkaklW0AA1jVg.jpg": {
       "status": "done",
@@ -4449,20 +4449,20 @@
       "last_updated": "2026-10-12T09:05:12"
     },
     "https://pbs.twimg.com/media/HQvLp_naIAAGbIj.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20260827150040_twitter_com_pr80net_status_2092990688128557453.json"
       ],
-      "last_updated": "2026-10-12T09:08:48",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260827150040im_/https://pbs.twimg.com/media/HQvLp_naIAAGbIj.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f23110>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 2
+      "last_updated": "2026-12-11T18:14:35",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260827150040/https://pbs.twimg.com/media/HQvLp_naIAAGbIj.jpg",
+      "miss_count": 4
     },
     "https://pbs.twimg.com/media/HQvL5febAAI7T4U.jpg": {
-      "status": "failed",
+      "status": "done",
       "referenced_by": [
         "20260827150117_twitter_com_pr80net_status_2092990841262621063.json"
       ],
-      "last_updated": "2026-10-12T09:08:51",
+      "last_updated": "2026-12-11T18:09:55",
       "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260827150117im_/https://pbs.twimg.com/media/HQvL5febAAI7T4U.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f4e6c0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
       "miss_count": 2
     },
@@ -4499,61 +4499,61 @@
       "referenced_by": [
         "20260827155122_twitter_com_pr80net_status_2093003446664515931.json"
       ],
-      "last_updated": "2026-10-12T09:05:14"
+      "last_updated": "2026-12-11T18:09:55"
     },
     "https://pbs.twimg.com/media/HQvVdzZbkAAdMNR.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260827155122_twitter_com_pr80net_status_2093003446664515931.json"
       ],
-      "last_updated": "2026-10-12T09:09:05",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260827155122im_/https://pbs.twimg.com/media/HQvVdzZbkAAdMNR.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6fb9670>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 2
+      "last_updated": "2026-12-11T18:15:07",
+      "last_reason": "ReadTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Read timed out. (read timeout=3)",
+      "miss_count": 4
     },
     "https://pbs.twimg.com/media/HQvVdyGbkAAy_DX.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20260827155122_twitter_com_pr80net_status_2093003446664515931.json"
       ],
-      "last_updated": "2026-10-12T09:09:08",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260827155122im_/https://pbs.twimg.com/media/HQvVdyGbkAAy_DX.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f4e600>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 2
+      "last_updated": "2026-12-11T18:15:24",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260827155122/https://pbs.twimg.com/media/HQvVdyGbkAAy_DX.jpg",
+      "miss_count": 4
     },
     "https://pbs.twimg.com/media/HQvVdyKbwAAYstY.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20260827155122_twitter_com_pr80net_status_2093003446664515931.json"
       ],
-      "last_updated": "2026-10-12T09:09:12",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260827155122im_/https://pbs.twimg.com/media/HQvVdyKbwAAYstY.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f9a210>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 2
+      "last_updated": "2026-12-11T18:15:46",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260827155122/https://pbs.twimg.com/media/HQvVdyKbwAAYstY.jpg",
+      "miss_count": 4
     },
     "https://pbs.twimg.com/media/HQvVdyKbMAAxhbc.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260827155122_twitter_com_pr80net_status_2093003446664515931.json"
       ],
-      "last_updated": "2026-10-12T09:09:16",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260827155122im_/https://pbs.twimg.com/media/HQvVdyKbMAAxhbc.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f6f320>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 2
+      "last_updated": "2026-12-11T18:16:01",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260827155122/https://pbs.twimg.com/media/HQvVdyKbMAAxhbc.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 4
     },
     "https://pbs.twimg.com/media/HQvRzuKaYAAZN9B.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260827155222_twitter_com_pr80net_status_2093003699358695501.json"
       ],
-      "last_updated": "2026-10-12T09:09:19",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260827155222im_/https://pbs.twimg.com/media/HQvRzuKaYAAZN9B.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6e03f80>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 2
+      "last_updated": "2026-12-11T18:16:05",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260827155222/https://pbs.twimg.com/media/HQvRzuKaYAAZN9B.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 4
     },
     "https://pbs.twimg.com/media/HQvRzuPakAAE3Uq.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260827155222_twitter_com_pr80net_status_2093003699358695501.json"
       ],
-      "last_updated": "2026-10-12T09:09:23",
-      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260827155222im_/https://pbs.twimg.com/media/HQvRzuPakAAE3Uq.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fc0b6f9a660>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
-      "miss_count": 2
+      "last_updated": "2026-12-11T18:16:08",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260827155222/https://pbs.twimg.com/media/HQvRzuPakAAE3Uq.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 4
     },
     "https://pbs.twimg.com/media/HQvsMM8bYAEc9gC.jpg": {
       "status": "done",
@@ -4561,6 +4561,57 @@
         "20260827173537_twitter_com_pr80net_status_2093029684170912018.json"
       ],
       "last_updated": "2026-10-12T09:05:15"
+    },
+    "https://pbs.twimg.com/media/HQved95aYAALe9q.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20260827162654_twitter_com_pr80net_status_2093012388492796226.json"
+      ],
+      "last_updated": "2026-12-11T18:09:56"
+    },
+    "https://pbs.twimg.com/media/HQviuRaacAEsNcz.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20260827165234_twitter_com_pr80net_status_2093018847104373234.json"
+      ],
+      "last_updated": "2026-12-11T18:09:56"
+    },
+    "https://pbs.twimg.com/media/HQxQBVfb0AABnbt.jpg": {
+      "status": "failed",
+      "referenced_by": [
+        "20260828004746_twitter_com_pr80net_status_2093138436228280497.json"
+      ],
+      "last_updated": "2026-12-11T18:16:12",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260828004746/https://pbs.twimg.com/media/HQxQBVfb0AABnbt.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
+    },
+    "https://pbs.twimg.com/media/HQ0SYtiW0AAHlzm.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20260828153337_twitter_com_pr80net_status_2093361368317771783.json"
+      ],
+      "last_updated": "2026-12-11T18:09:58"
+    },
+    "https://pbs.twimg.com/media/HQ0SZMVXkAAuoTz.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20260828153337_twitter_com_pr80net_status_2093361368317771783.json"
+      ],
+      "last_updated": "2026-12-11T18:09:59"
+    },
+    "https://pbs.twimg.com/media/HRUH32yaQAA8b5v.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20260903191141_twitter_com_pr80net_status_2095590572866322511.json"
+      ],
+      "last_updated": "2026-12-11T18:09:58"
+    },
+    "https://pbs.twimg.com/media/HT_fsK2aMAAjGq9.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261010012212_twitter_com_pr80net_status_2108729779273023846.json"
+      ],
+      "last_updated": "2026-12-11T18:09:59"
     }
   },
   "videos": {
@@ -5155,7 +5206,20 @@
         "20261008140106_twitter_com_pr80net_status_2108195986707492950.json",
         "20261008154241_twitter_com_pr80net_status_2108221554010275883.json",
         "20261010014922_twitter_com_pr80net_status_2108736614692499588.json",
-        "20261010064132_twitter_com_pr80net_status_2108810144075432005.json"
+        "20261010064132_twitter_com_pr80net_status_2108810144075432005.json",
+        "20260827161103_twitter_com_pr80net_status_2093008402163323001.json",
+        "20260827162654_twitter_com_pr80net_status_2093012388492796226.json",
+        "20260827165234_twitter_com_pr80net_status_2093018847104373234.json",
+        "20260828004746_twitter_com_pr80net_status_2093138436228280497.json",
+        "20260828153337_twitter_com_pr80net_status_2093361368317771783.json",
+        "20260903174602_twitter_com_pr80net_status_2095569019478921250.json",
+        "20260903180126_twitter_com_pr80net_status_2095572893103174018.json",
+        "20260903191141_twitter_com_pr80net_status_2095590572866322511.json",
+        "20260903191229_twitter_com_pr80net_status_2095590776248176681.json",
+        "20260923153535_twitter_com_pr80net_status_2102783947767968252.json",
+        "20261008130452_twitter_com_pr80net_status_2108181836233154838.json",
+        "20261010012212_twitter_com_pr80net_status_2108729779273023846.json",
+        "20261010051129_twitter_com_pr80net_status_2108787480925540848.json"
       ],
       "last_updated": "2026-08-09T05:42:34"
     },
@@ -5412,7 +5476,8 @@
       "status": "done",
       "referenced_by": [
         "20260801042114_twitter_com_pr80net_status_2083407684251103384.json",
-        "20260825072002_twitter_com_pr80net_status_2092149990269628881.json"
+        "20260825072002_twitter_com_pr80net_status_2092149990269628881.json",
+        "20260828153337_twitter_com_pr80net_status_2093361368317771783.json"
       ],
       "last_updated": "2026-08-09T05:42:34"
     },
@@ -6117,7 +6182,8 @@
       "status": "done",
       "referenced_by": [
         "20260813140254_twitter_com_pr80net_status_2087902719579414947.json",
-        "20260827143032_twitter_com_pr80net_status_2092983104994701761.json"
+        "20260827143032_twitter_com_pr80net_status_2092983104994701761.json",
+        "20260827161103_twitter_com_pr80net_status_2093008402163323001.json"
       ],
       "last_updated": "2026-08-30T18:07:04"
     },
@@ -6310,7 +6376,10 @@
       "referenced_by": [
         "20260819093245_twitter_com_pr80net_status_2090009062851412096.json",
         "20260903192707_twitter_com_pr80net_status_2095594458205327634.json",
-        "20260903193040_twitter_com_pr80net_status_2095595351982162260.json"
+        "20260903193040_twitter_com_pr80net_status_2095595351982162260.json",
+        "20260903174602_twitter_com_pr80net_status_2095569019478921250.json",
+        "20260903191229_twitter_com_pr80net_status_2095590776248176681.json",
+        "20260923153535_twitter_com_pr80net_status_2102783947767968252.json"
       ],
       "last_updated": "2026-08-30T18:07:05"
     },
@@ -6535,7 +6604,11 @@
         "20260827152233_twitter_com_pr80net_status_2092996195513974997.json",
         "20260827155122_twitter_com_pr80net_status_2093003446664515931.json",
         "20260827155222_twitter_com_pr80net_status_2093003699358695501.json",
-        "20260827173537_twitter_com_pr80net_status_2093029684170912018.json"
+        "20260827173537_twitter_com_pr80net_status_2093029684170912018.json",
+        "20260827162654_twitter_com_pr80net_status_2093012388492796226.json",
+        "20260827165234_twitter_com_pr80net_status_2093018847104373234.json",
+        "20260828004746_twitter_com_pr80net_status_2093138436228280497.json",
+        "20260828153337_twitter_com_pr80net_status_2093361368317771783.json"
       ],
       "last_updated": "2026-08-30T18:07:05"
     },
@@ -6582,21 +6655,25 @@
     "https://pbs.twimg.com/profile_images/2075617491817226240/WqJS9TrP_normal.jpg": {
       "status": "done",
       "referenced_by": [
-        "20260827143032_twitter_com_pr80net_status_2092983104994701761.json"
+        "20260827143032_twitter_com_pr80net_status_2092983104994701761.json",
+        "20260827161103_twitter_com_pr80net_status_2093008402163323001.json"
       ],
       "last_updated": "2026-09-20T17:38:26"
     },
     "https://pbs.twimg.com/profile_images/2078422244280418304/fh20vcgJ_normal.jpg": {
       "status": "done",
       "referenced_by": [
-        "20260827143032_twitter_com_pr80net_status_2092983104994701761.json"
+        "20260827143032_twitter_com_pr80net_status_2092983104994701761.json",
+        "20260827161103_twitter_com_pr80net_status_2093008402163323001.json"
       ],
       "last_updated": "2026-09-20T17:38:26"
     },
     "https://pbs.twimg.com/profile_images/2092286962027892736/wekn6ZoR_normal.jpg": {
       "status": "failed_all",
       "referenced_by": [
-        "20260827143032_twitter_com_pr80net_status_2092983104994701761.json"
+        "20260827143032_twitter_com_pr80net_status_2092983104994701761.json",
+        "20260827161103_twitter_com_pr80net_status_2093008402163323001.json",
+        "20260827165234_twitter_com_pr80net_status_2093018847104373234.json"
       ],
       "last_updated": "2026-10-12T09:12:03",
       "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260827143032if_/https://pbs.twimg.com/profile_images/2092286962027892736/wekn6ZoR_normal.jpg",
@@ -6654,7 +6731,8 @@
     "https://pbs.twimg.com/profile_images/2093737688734294016/u8dhd7WC_normal.jpg": {
       "status": "failed",
       "referenced_by": [
-        "20260903192707_twitter_com_pr80net_status_2095594458205327634.json"
+        "20260903192707_twitter_com_pr80net_status_2095594458205327634.json",
+        "20260903191229_twitter_com_pr80net_status_2095590776248176681.json"
       ],
       "last_updated": "2026-10-12T09:12:12",
       "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260903192707im_/https://pbs.twimg.com/profile_images/2093737688734294016/u8dhd7WC_400x400.jpg (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f2765f11fd0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
@@ -6664,16 +6742,33 @@
       "status": "done",
       "referenced_by": [
         "20260903192707_twitter_com_pr80net_status_2095594458205327634.json",
-        "20260903193040_twitter_com_pr80net_status_2095595351982162260.json"
+        "20260903193040_twitter_com_pr80net_status_2095595351982162260.json",
+        "20260903174602_twitter_com_pr80net_status_2095569019478921250.json",
+        "20260903191229_twitter_com_pr80net_status_2095590776248176681.json"
       ],
       "last_updated": "2026-10-12T09:11:38"
     },
     "https://pbs.twimg.com/profile_images/2087098408909811712/mfNESRHe_normal.jpg": {
       "status": "done",
       "referenced_by": [
-        "20260903193040_twitter_com_pr80net_status_2095595351982162260.json"
+        "20260903193040_twitter_com_pr80net_status_2095595351982162260.json",
+        "20260903191141_twitter_com_pr80net_status_2095590572866322511.json",
+        "20260903191229_twitter_com_pr80net_status_2095590776248176681.json"
       ],
       "last_updated": "2026-10-12T09:11:38"
+    },
+    "https://pbs.twimg.com/profile_images/2085400691208859649/lMAlJB0c_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20260827161103_twitter_com_pr80net_status_2093008402163323001.json",
+        "20260827162654_twitter_com_pr80net_status_2093012388492796226.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/1967985654865989634/AOuJ3T6N_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261010012212_twitter_com_pr80net_status_2108729779273023846.json"
+      ]
     }
   },
   "media": {
@@ -7772,8 +7867,8 @@
           "https://pbs.twimg.com/profile_images/2082382691610271744/J5uDAkCO_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 8
+      "last_updated": "2026-12-11T18:10:06",
+      "miss_count": 9
     },
     "20260729083804_twitter_com_pr80net_status_2082385153612263586.json": {
       "status": "failed",
@@ -7790,8 +7885,8 @@
           "https://pbs.twimg.com/profile_images/2082382691610271744/J5uDAkCO_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 8
+      "last_updated": "2026-12-11T18:10:06",
+      "miss_count": 9
     },
     "20260729084131_twitter_com_pr80net_status_2082386021677985827.json": {
       "status": "done",
@@ -7863,8 +7958,8 @@
           "https://pbs.twimg.com/profile_images/2082382691610271744/J5uDAkCO_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:10:23",
-      "miss_count": 8
+      "last_updated": "2026-12-11T18:10:05",
+      "miss_count": 9
     },
     "20260730061003_twitter_com_pr80net_status_2082710293332050254.json": {
       "status": "done",
@@ -8160,8 +8255,8 @@
           "https://pbs.twimg.com/profile_images/2083182116012224512/rSNbGMS3_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 8
+      "last_updated": "2026-12-11T18:09:58",
+      "miss_count": 9
     },
     "20260803091018_twitter_com_pr80net_status_2084205206695526877.json": {
       "status": "done",
@@ -8698,8 +8793,8 @@
           "https://pbs.twimg.com/profile_images/1973021841665986560/63J0tKrz_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 8
+      "last_updated": "2026-12-11T18:09:54",
+      "miss_count": 9
     },
     "20260805115341_twitter_com_pr80net_status_2084971098735829136.json": {
       "status": "failed",
@@ -8714,8 +8809,8 @@
           "https://pbs.twimg.com/profile_images/2083182116012224512/rSNbGMS3_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 8
+      "last_updated": "2026-12-11T18:09:55",
+      "miss_count": 9
     },
     "20260805115917_twitter_com_pr80net_status_2084972509460660590.json": {
       "status": "done",
@@ -9617,8 +9712,8 @@
           "https://pbs.twimg.com/profile_images/2083182116012224512/rSNbGMS3_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:10:00",
+      "miss_count": 7
     },
     "20260810090314_twitter_com_pr80net_status_2086740144200298968.json": {
       "status": "done",
@@ -9891,8 +9986,8 @@
           "https://pbs.twimg.com/profile_images/1989627623304302594/iRhfipvR_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:10:06",
+      "miss_count": 7
     },
     "20260812154309_twitter_com_pr80net_status_2087565561412964730.json": {
       "status": "done",
@@ -10060,8 +10155,8 @@
           "https://pbs.twimg.com/profile_images/2085026434775724032/r4EQZgw0_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:10:07",
+      "miss_count": 7
     },
     "20260813130307_twitter_com_pr80net_status_2087887676225777727.json": {
       "status": "done",
@@ -10105,8 +10200,8 @@
           "https://pbs.twimg.com/profile_images/2083182116012224512/rSNbGMS3_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:09:54",
+      "miss_count": 7
     },
     "20260813132233_twitter_com_pr80net_status_2087892566872351132.json": {
       "status": "failed",
@@ -10121,8 +10216,8 @@
           "https://pbs.twimg.com/profile_images/2083182116012224512/rSNbGMS3_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:09:54",
+      "miss_count": 7
     },
     "20260813135836_twitter_com_pr80net_status_2087901636849234195.json": {
       "status": "failed",
@@ -10137,8 +10232,8 @@
           "https://pbs.twimg.com/profile_images/2083182116012224512/rSNbGMS3_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 4
+      "last_updated": "2026-12-11T18:09:54",
+      "miss_count": 5
     },
     "20260813135848_twitter_com_pr80net_status_2087901688170758501.json": {
       "status": "done",
@@ -10168,8 +10263,8 @@
           "https://pbs.twimg.com/profile_images/2083182116012224512/rSNbGMS3_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:09:54",
+      "miss_count": 7
     },
     "20260813135959_twitter_com_pr80net_status_2087901987103031784.json": {
       "status": "done",
@@ -10326,8 +10421,8 @@
           "https://pbs.twimg.com/profile_images/2085026434775724032/r4EQZgw0_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:09:59",
+      "miss_count": 7
     },
     "20260814112821_twitter_com_pr80net_status_2088226214041604278.json": {
       "status": "done",
@@ -10454,8 +10549,8 @@
           "https://pbs.twimg.com/profile_images/2085026434775724032/r4EQZgw0_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:10:07",
+      "miss_count": 7
     },
     "20260815141430_twitter_com_pr80net_status_2088630414441435260.json": {
       "status": "done",
@@ -10729,8 +10824,8 @@
           "https://pbs.twimg.com/profile_images/2085026434775724032/r4EQZgw0_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 5
+      "last_updated": "2026-12-11T18:10:07",
+      "miss_count": 6
     },
     "20260818122516_twitter_com_pr80net_status_2089690089869963578.json": {
       "status": "failed",
@@ -10745,8 +10840,8 @@
           "https://pbs.twimg.com/profile_images/2087888700663382016/-cX8Tt5E_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 4
+      "last_updated": "2026-12-11T18:09:58",
+      "miss_count": 5
     },
     "20260818122616_twitter_com_pr80net_status_2089690339762418002.json": {
       "status": "done",
@@ -10945,8 +11040,8 @@
           "https://pbs.twimg.com/profile_images/1682049945384407041/a7quSn3G_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 6
+      "last_updated": "2026-12-11T18:09:55",
+      "miss_count": 7
     },
     "20260819092114_twitter_com_pr80net_status_2090006164365082920.json": {
       "status": "done",
@@ -11021,8 +11116,8 @@
           "https://pbs.twimg.com/profile_images/2085026434775724032/r4EQZgw0_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 5
+      "last_updated": "2026-12-11T18:09:54",
+      "miss_count": 6
     },
     "20260819131036_twitter_com_pr80net_status_2090063883864269029.json": {
       "status": "failed",
@@ -11038,8 +11133,8 @@
           "https://pbs.twimg.com/profile_images/1982087774955053056/njuGsRcO_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 4
+      "last_updated": "2026-12-11T18:09:58",
+      "miss_count": 5
     },
     "20260819135252_twitter_com_pr80net_status_2090074522661814401.json": {
       "status": "done",
@@ -11072,8 +11167,8 @@
           "https://pbs.twimg.com/profile_images/2085026434775724032/r4EQZgw0_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 4
+      "last_updated": "2026-12-11T18:09:58",
+      "miss_count": 5
     },
     "20260819144520_twitter_com_pr80net_status_2090087725311660517.json": {
       "status": "done",
@@ -11228,8 +11323,8 @@
           "https://pbs.twimg.com/profile_images/2085026434775724032/r4EQZgw0_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 4
+      "last_updated": "2026-12-11T18:09:59",
+      "miss_count": 5
     },
     "20260819154958_twitter_com_pr80net_status_2090103993033007567.json": {
       "status": "done",
@@ -11305,8 +11400,8 @@
           "https://pbs.twimg.com/profile_images/1982087774955053056/njuGsRcO_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 4
+      "last_updated": "2026-12-11T18:10:09",
+      "miss_count": 5
     },
     "20260821173202_twitter_com_pr80net_status_2090854453947908409.json": {
       "status": "done",
@@ -11342,8 +11437,8 @@
           "https://pbs.twimg.com/profile_images/2091048008662372352/hlAHpEGi_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 4
+      "last_updated": "2026-12-11T18:10:09",
+      "miss_count": 5
     },
     "20260823070732_twitter_com_pr80net_status_2091422068462289318.json": {
       "status": "done",
@@ -11408,8 +11503,8 @@
           "https://pbs.twimg.com/profile_images/2091048008662372352/hlAHpEGi_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 4
+      "last_updated": "2026-12-11T18:10:09",
+      "miss_count": 5
     },
     "20260824083403_twitter_com_pr80net_status_2091806230469886373.json": {
       "status": "done",
@@ -11635,8 +11730,8 @@
           "https://pbs.twimg.com/profile_images/2092148489149161473/pAITmmYu_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 4
+      "last_updated": "2026-12-11T18:10:05",
+      "miss_count": 5
     },
     "20260825123321_twitter_com_pr80net_status_2092228840412352765.json": {
       "status": "done",
@@ -11940,8 +12035,8 @@
           "https://pbs.twimg.com/profile_images/2082864451389435904/P10So_Oz_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 4
+      "last_updated": "2026-12-11T18:10:01",
+      "miss_count": 5
     },
     "20260827112931_twitter_com_pr80net_status_2092937550491218305.json": {
       "status": "done",
@@ -11977,7 +12072,7 @@
       "miss_count": 2
     },
     "20260827150601_twitter_com_pr80net_status_2092992035330658814.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HQvM-1ha8AAWAaT.jpg"
@@ -11989,8 +12084,8 @@
           "https://pbs.twimg.com/profile_images/2092264793378099201/nwq8pqCe_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 4
+      "last_updated": "2026-12-11T18:14:50",
+      "miss_count": 5
     },
     "20260827150730_twitter_com_pr80net_status_2092992405519904952.json": {
       "status": "done",
@@ -12039,8 +12134,8 @@
           "https://pbs.twimg.com/profile_images/2092516554382733312/UPsZa9-Z_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:10:53",
-      "miss_count": 1
+      "last_updated": "2026-12-11T18:10:03",
+      "miss_count": 2
     },
     "20260826131513_twitter_com_pr80net_status_2092601761018376635.json": {
       "status": "done",
@@ -12121,7 +12216,7 @@
       "last_updated": "2026-10-12T09:11:38"
     },
     "20260827150040_twitter_com_pr80net_status_2092990688128557453.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HQvLp_naIAAGbIj.jpg"
@@ -12133,11 +12228,11 @@
           "https://pbs.twimg.com/profile_images/2092264793378099201/nwq8pqCe_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:09:46",
-      "miss_count": 2
+      "last_updated": "2026-12-11T18:14:35",
+      "miss_count": 3
     },
     "20260827150117_twitter_com_pr80net_status_2092990841262621063.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HQvL5febAAI7T4U.jpg"
@@ -12149,7 +12244,7 @@
           "https://pbs.twimg.com/profile_images/2092264793378099201/nwq8pqCe_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:11:38"
+      "last_updated": "2026-12-11T18:09:55"
     },
     "20260827150542_twitter_com_pr80net_status_2092991953063616980.json": {
       "status": "done",
@@ -12200,7 +12295,8 @@
           "https://pbs.twimg.com/profile_images/2092264793378099201/nwq8pqCe_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:11:38"
+      "last_updated": "2026-12-11T18:10:09",
+      "miss_count": 1
     },
     "20260827155222_twitter_com_pr80net_status_2093003699358695501.json": {
       "status": "failed",
@@ -12216,7 +12312,8 @@
           "https://pbs.twimg.com/profile_images/2092264793378099201/nwq8pqCe_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:11:38"
+      "last_updated": "2026-12-11T18:10:02",
+      "miss_count": 1
     },
     "20260827173537_twitter_com_pr80net_status_2093029684170912018.json": {
       "status": "done",
@@ -12245,7 +12342,8 @@
           "https://pbs.twimg.com/profile_images/2093066704456953856/2BIY4fKr_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T09:12:05"
+      "last_updated": "2026-12-11T18:09:58",
+      "miss_count": 1
     },
     "20260903193040_twitter_com_pr80net_status_2095595351982162260.json": {
       "status": "done",
@@ -12327,6 +12425,185 @@
         ]
       },
       "last_updated": "2026-10-12T09:05:15"
+    },
+    "20260827161103_twitter_com_pr80net_status_2093008402163323001.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2081293237512474624/vfSaAf5S_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2085400691208859649/lMAlJB0c_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2075617491817226240/WqJS9TrP_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2061983590704107520/hIEJtPra_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2078422244280418304/fh20vcgJ_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2092286962027892736/wekn6ZoR_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-11T18:09:55"
+    },
+    "20260827162654_twitter_com_pr80net_status_2093012388492796226.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HQved95aYAALe9q.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2081293237512474624/vfSaAf5S_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2085400691208859649/lMAlJB0c_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2092264793378099201/nwq8pqCe_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-11T18:09:56"
+    },
+    "20260827165234_twitter_com_pr80net_status_2093018847104373234.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HQviuRaacAEsNcz.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2081293237512474624/vfSaAf5S_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2092286962027892736/wekn6ZoR_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2092264793378099201/nwq8pqCe_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-11T18:09:56"
+    },
+    "20260828004746_twitter_com_pr80net_status_2093138436228280497.json": {
+      "status": "failed",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HQxQBVfb0AABnbt.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2081293237512474624/vfSaAf5S_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2092264793378099201/nwq8pqCe_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-11T18:10:00",
+      "miss_count": 1
+    },
+    "20260828153337_twitter_com_pr80net_status_2093361368317771783.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HQ0SYtiW0AAHlzm.jpg",
+          "https://pbs.twimg.com/media/HQ0SZMVXkAAuoTz.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2081293237512474624/vfSaAf5S_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2067517312576421888/aGH7Myxd_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2092264793378099201/nwq8pqCe_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-11T18:09:59"
+    },
+    "20260903174602_twitter_com_pr80net_status_2095569019478921250.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2081293237512474624/vfSaAf5S_normal.jpg",
+          "https://pbs.twimg.com/profile_images/1842146606113845248/XID6YDcK_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2093066704456953856/2BIY4fKr_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-11T18:09:58"
+    },
+    "20260903180126_twitter_com_pr80net_status_2095572893103174018.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2081293237512474624/vfSaAf5S_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-11T18:09:58"
+    },
+    "20260903191141_twitter_com_pr80net_status_2095590572866322511.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HRUH32yaQAA8b5v.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2081293237512474624/vfSaAf5S_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2087098408909811712/mfNESRHe_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-11T18:09:58"
+    },
+    "20260903191229_twitter_com_pr80net_status_2095590776248176681.json": {
+      "status": "failed",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2081293237512474624/vfSaAf5S_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2087098408909811712/mfNESRHe_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2093066704456953856/2BIY4fKr_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2093737688734294016/u8dhd7WC_normal.jpg",
+          "https://pbs.twimg.com/profile_images/1842146606113845248/XID6YDcK_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-11T18:09:58",
+      "miss_count": 1
+    },
+    "20260923153535_twitter_com_pr80net_status_2102783947767968252.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2081293237512474624/vfSaAf5S_normal.jpg",
+          "https://pbs.twimg.com/profile_images/1842146606113845248/XID6YDcK_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-11T18:09:58"
+    },
+    "20261008130452_twitter_com_pr80net_status_2108181836233154838.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2081293237512474624/vfSaAf5S_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-11T18:09:58"
+    },
+    "20261010012212_twitter_com_pr80net_status_2108729779273023846.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HT_fsK2aMAAjGq9.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2081293237512474624/vfSaAf5S_normal.jpg",
+          "https://pbs.twimg.com/profile_images/1967985654865989634/AOuJ3T6N_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-11T18:09:59"
+    },
+    "20261010051129_twitter_com_pr80net_status_2108787480925540848.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2081293237512474624/vfSaAf5S_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-11T18:09:58"
     }
   }
 }

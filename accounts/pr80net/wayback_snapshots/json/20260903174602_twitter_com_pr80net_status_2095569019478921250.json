@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1132729630245265408",
+    "conversation_id": "2095569019478921250",
+    "created_at": "2026-09-03T17:46:02.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-03T18:46:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2095569019478921250"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 35,
+          "id": "1386670401422434304",
+          "start": 22,
+          "username": "xx1012000456"
+        },
+        {
+          "end": 52,
+          "id": "1464941699889696768",
+          "start": 38,
+          "username": "drugs_artists"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2095569019478921250",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {
+        "mentions": [
+          {
+            "end": 35,
+            "id": "1386670401422434304",
+            "start": 22,
+            "username": "xx1012000456"
+          },
+          {
+            "end": 52,
+            "id": "1464941699889696768",
+            "start": 38,
+            "username": "drugs_artists"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/i/chat/group_j…",
+            "end": 330,
+            "expanded_url": "https://x.com/i/chat/group_join/g2093287882618524147/d03W4h9S3h",
+            "start": 307,
+            "url": "https://t.co/Pg9w8JMTgc"
+          }
+        ]
+      },
+      "text": "公示\n首先为璐璐默哀 其次\n名人堂梦工厂公子@xx1012000456\n沐雨@drugs_artists 招募有能力的运营人士\n正式接管永夜安港 我们俩去他家与阿姨与璐的姐姐商谈气氛很压抑，不过还是拷到了扎17与永夜安港的账号密码邮箱和验证，但他以前的合同与营业执照已不能再使用\n只带走了剩下的货物包装说明书瓶子等，最重要的是要到了普瑞原粉的99.7检测报告\n名人堂梦工厂接手后价格不变抽奖与活动不变，品质包装说明书不变，包装依旧使用的我与璐设计的第三代包装，尽量做到与璐生前一个标准 联系永夜安港扎17与沐雨或公子都可以\n另外 从其姐姐口中得知他真正的死因是药物诱发了高血压脑溢血而去世 墓地也选好了\n为他默哀\nhttps://t.co/Pg9w8JMTgc"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "公示\n首先为璐璐默哀 其次\n名人堂梦工厂公子@xx1012000456\n沐雨@drugs_artists 招募有能力的运营人士\n正式接管永夜安港 我们俩去他家与阿姨与璐的姐姐商谈气氛很压抑，不过还是拷到了扎17与永夜安港的账号密码邮箱和验证，但他以前的合同与营业执照已不能再使用"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1132729630245265408",
+        "conversation_id": "2095569019478921250",
+        "created_at": "2026-09-03T17:46:02.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-03T18:46:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2095569019478921250"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 35,
+              "id": "1386670401422434304",
+              "start": 22,
+              "username": "xx1012000456"
+            },
+            {
+              "end": 52,
+              "id": "1464941699889696768",
+              "start": 38,
+              "username": "drugs_artists"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2095569019478921250",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 35,
+                "id": "1386670401422434304",
+                "start": 22,
+                "username": "xx1012000456"
+              },
+              {
+                "end": 52,
+                "id": "1464941699889696768",
+                "start": 38,
+                "username": "drugs_artists"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 330,
+                "expanded_url": "https://x.com/i/chat/group_join/g2093287882618524147/d03W4h9S3h",
+                "start": 307,
+                "url": "https://t.co/Pg9w8JMTgc"
+              }
+            ]
+          },
+          "text": "公示\n首先为璐璐默哀 其次\n名人堂梦工厂公子@xx1012000456\n沐雨@drugs_artists 招募有能力的运营人士\n正式接管永夜安港 我们俩去他家与阿姨与璐的姐姐商谈气氛很压抑，不过还是拷到了扎17与永夜安港的账号密码邮箱和验证，但他以前的合同与营业执照已不能再使用\n只带走了剩下的货物包装说明书瓶子等，最重要的是要到了普瑞原粉的99.7检测报告\n名人堂梦工厂接手后价格不变抽奖与活动不变，品质包装说明书不变，包装依旧使用的我与璐设计的第三代包装，尽量做到与璐生前一个标准 联系永夜安港扎17与沐雨或公子都可以\n另外 从其姐姐口中得知他真正的死因是药物诱发了高血压脑溢血而去世 墓地也选好了\n为他默哀\nhttps://t.co/Pg9w8JMTgc"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "公示\n首先为璐璐默哀 其次\n名人堂梦工厂公子@xx1012000456\n沐雨@drugs_artists 招募有能力的运营人士\n正式接管永夜安港 我们俩去他家与阿姨与璐的姐姐商谈气氛很压抑，不过还是拷到了扎17与永夜安港的账号密码邮箱和验证，但他以前的合同与营业执照已不能再使用"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-26T19:26:03.000Z",
+        "description": "https://t.co/U6cOi5U2lA\n平等尊重每一个人，才能获得每一个人平等的尊重。\n极端冷门药物科普 / 平等交流社区 / 友一切人工回fo\nSponsored by Zakky's @17_ZakkysLab\nCreated by Luvsenberg",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 111,
+                "start": 98,
+                "username": "17_ZakkysLab"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/ilovepr80",
+                "end": 23,
+                "expanded_url": "https://t.me/ilovepr80",
+                "start": 0,
+                "url": "https://t.co/U6cOi5U2lA"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pr80.net",
+                "end": 23,
+                "expanded_url": "https://pr80.net/",
+                "start": 0,
+                "url": "https://t.co/Un7kre1jRa"
+              }
+            ]
+          }
+        },
+        "id": "1132729630245265408",
+        "is_identity_verified": false,
+        "location": "永夜安港",
+        "most_recent_tweet_id": "2095569019478921250",
+        "name": "pr80.net 永夜安港",
+        "pinned_tweet_id": "2093316083445063776",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1132729630245265408/1785053954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081293237512474624/vfSaAf5S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1264,
+          "following_count": 609,
+          "like_count": 19,
+          "listed_count": 1,
+          "media_count": 109,
+          "tweet_count": 372
+        },
+        "url": "https://t.co/Un7kre1jRa",
+        "username": "pr80net",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-26T13:16:21.000Z",
+        "description": "TG:@gongzisama\nod和策划药圈子的科普博主，药师、策划师、律师和准医师一体机\n提问箱：https://t.co/FKsoJLOqSC 大概几天统一回复一次\n备用小号：@gongzisama1 \n策划药官方：名人堂梦工场@mingrentangRC",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 3,
+                "username": "gongzisama"
+              },
+              {
+                "end": 102,
+                "start": 90,
+                "username": "gongzisama1"
+              },
+              {
+                "end": 130,
+                "start": 116,
+                "username": "mingrentangRC"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/gongzisama",
+                "end": 73,
+                "expanded_url": "http://ngl.link/gongzisama",
+                "start": 50,
+                "url": "https://t.co/FKsoJLOqSC"
+              }
+            ]
+          }
+        },
+        "id": "1386670401422434304",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2095468456569364635",
+        "name": "x-square「公子」様",
+        "pinned_tweet_id": "2089350220362678485",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1842146606113845248/XID6YDcK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1993,
+          "following_count": 969,
+          "like_count": 178,
+          "listed_count": 2,
+          "media_count": 80,
+          "tweet_count": 2335
+        },
+        "url": "",
+        "username": "xx1012000456",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-28T12:58:24.000Z",
+        "description": "药物百科前wiki主|投稿报告请私信我|4i男娘INFPI|愿每一位药物滥用者都能脱离深渊|提供药物/精神病咨询|im crazy!年号雨玄二年\n名人堂梦工厂RC-沐雨 零售策划药产品联系我的https://t.co/QsZVHyAmQG \n我的双子星：@qiyueqiye11",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 139,
+                "start": 127,
+                "username": "qiyueqiye11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/drug_artist",
+                "end": 119,
+                "expanded_url": "http://t.me/drug_artist",
+                "start": 96,
+                "url": "https://t.co/QsZVHyAmQG"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "http://yaowubaike.ca",
+                "start": 0,
+                "url": "https://t.co/7EyvDSe3J6"
+              }
+            ]
+          }
+        },
+        "id": "1464941699889696768",
+        "is_identity_verified": false,
+        "location": "Xanax天国8mg自治区",
+        "most_recent_tweet_id": "2095555711891878251",
+        "name": "沐雨八世",
+        "pinned_tweet_id": "2093068227492651062",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1464941699889696768/1787861084",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093066704456953856/2BIY4fKr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 509,
+          "following_count": 59,
+          "like_count": 77,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 57
+        },
+        "url": "https://t.co/7EyvDSe3J6",
+        "username": "drugs_artists",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

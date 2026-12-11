@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1132729630245265408",
+    "conversation_id": "2093138436228280497",
+    "created_at": "2026-08-28T00:47:46.000Z",
+    "display_text_range": [
+      0,
+      145
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-28T01:47:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2093138436228280497"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/17_ZakkysLab/s…",
+          "end": 169,
+          "expanded_url": "https://twitter.com/17_ZakkysLab/status/2093135936091763114",
+          "start": 146,
+          "url": "https://t.co/8VfqzyRkZS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2093138436228280497",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2093135936091763114",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "避雷，这sb通宵的原因是跟我说带我打瓦包C包爆杀，然后连输了N页给我钻3干到马上钻1了，现在睡觉是因为我们最终的目标变成了赢一把就睡。本来打算看他带我爆杀两把上超凡睡觉，现在我要考虑一下明天带着这个0.9rating的坑比会不会掉到白金去了，避雷一下扎叔的打瓦邀请，此人打什么图都选钱包的。 https://t.co/8VfqzyRkZS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 614,
+        "media_key": "3_2093135910699520000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HQxQBVfb0AABnbt.jpg",
+        "width": 735
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1132729630245265408",
+        "conversation_id": "2093138436228280497",
+        "created_at": "2026-08-28T00:47:46.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-28T01:47:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2093138436228280497"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/17_ZakkysLab/s…",
+              "end": 169,
+              "expanded_url": "https://twitter.com/17_ZakkysLab/status/2093135936091763114",
+              "start": 146,
+              "url": "https://t.co/8VfqzyRkZS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2093138436228280497",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2093135936091763114",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "避雷，这sb通宵的原因是跟我说带我打瓦包C包爆杀，然后连输了N页给我钻3干到马上钻1了，现在睡觉是因为我们最终的目标变成了赢一把就睡。本来打算看他带我爆杀两把上超凡睡觉，现在我要考虑一下明天带着这个0.9rating的坑比会不会掉到白金去了，避雷一下扎叔的打瓦邀请，此人打什么图都选钱包的。 https://t.co/8VfqzyRkZS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2093135910699520000"
+          ]
+        },
+        "author_id": "1789010584731586561",
+        "conversation_id": "2093135936091763114",
+        "created_at": "2026-08-28T00:37:50.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-28T01:37:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2093135936091763114"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/r3kN1HFXSU",
+              "end": 102,
+              "expanded_url": "https://x.com/17_ZakkysLab/status/2093135936091763114/photo/1",
+              "media_key": "3_2093135910699520000",
+              "start": 79,
+              "url": "https://t.co/r3kN1HFXSU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2093135936091763114",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2093135910699520000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天通宵了，补个觉，发货是正常发的，不过单号要下午甚至晚上才能给了，笨笨发货员整不明白录单号操作，下单请按自动回复的格式离线留口令和信息下单即可，醒来了排单 https://t.co/r3kN1HFXSU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-26T19:26:03.000Z",
+        "description": "https://t.co/U6cOi5U2lA\n平等尊重每一个人，才能获得每一个人平等的尊重。\n极端冷门药物科普 / 平等交流社区 / 友一切人工回fo\nSponsored by Zakky's @17_ZakkysLab\nCreated by Luvsenberg",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 111,
+                "start": 98,
+                "username": "17_ZakkysLab"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/ilovepr80",
+                "end": 23,
+                "expanded_url": "https://t.me/ilovepr80",
+                "start": 0,
+                "url": "https://t.co/U6cOi5U2lA"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pr80.net",
+                "end": 23,
+                "expanded_url": "https://pr80.net/",
+                "start": 0,
+                "url": "https://t.co/Un7kre1jRa"
+              }
+            ]
+          }
+        },
+        "id": "1132729630245265408",
+        "is_identity_verified": false,
+        "location": "永夜安港",
+        "most_recent_tweet_id": "2093138436228280497",
+        "name": "pr80.net 永夜安港",
+        "pinned_tweet_id": "2092989108331360418",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1132729630245265408/1785053954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081293237512474624/vfSaAf5S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1143,
+          "following_count": 629,
+          "like_count": 19,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 367
+        },
+        "url": "https://t.co/Un7kre1jRa",
+        "username": "pr80net",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-10T19:12:26.000Z",
+        "description": "扎鸡兄弟 Los Pollos Hermanos",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Zakky979",
+                "end": 23,
+                "expanded_url": "https://t.me/Zakky979",
+                "start": 0,
+                "url": "https://t.co/ALxTTL6SOC"
+              }
+            ]
+          }
+        },
+        "id": "1789010584731586561",
+        "is_identity_verified": false,
+        "location": "阿尔伯克基",
+        "most_recent_tweet_id": "2093135936091763114",
+        "name": "扎17",
+        "pinned_tweet_id": "2092636720026288426",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1789010584731586561/1787669819",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092264793378099201/nwq8pqCe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 161,
+          "following_count": 51,
+          "like_count": 155,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 110
+        },
+        "url": "https://t.co/ALxTTL6SOC",
+        "username": "17_ZakkysLab",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
